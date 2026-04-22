@@ -1,0 +1,17 @@
+// mcp.json  ← Cursor, Claude Code, Windsurf all look for this
+{
+  "mcpServers": {
+    "ai-assistance-tools": {
+      "command": "npx",
+      "args": ["tsx", "mcp/index.ts"],
+      "env": {
+        "DATABASE_URL": "${DATABASE_URL}",
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}",
+        "GITHUB_OWNER": "${GITHUB_OWNER}",
+        "GITHUB_REPO": "${GITHUB_REPO}",
+        "AI_PROVIDER": "${AI_PROVIDER}",
+        "AI_API_KEY": "${AI_API_KEY}"
+      }
+    }
+  }
+}

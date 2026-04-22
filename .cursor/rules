@@ -1,0 +1,15 @@
+Stack: Node.js + TypeScript, Express, Postgres, Zod
+
+Folder rules:
+- src/ = Express server and config
+- lib/ = thin utilities only (db, llm, github, git)
+- scripts/ = one script per developer automation task
+- evals/ = tests, always mock external calls
+- context/ = read before starting any feature
+
+Conventions:
+- New route → src/routes/your-thing.ts, register in src/server.ts
+- New script → scripts/your-task.ts, add npm script in package.json
+- Zod for all request body validation
+- Never import openai/anthropic directly — always use lib/llm.ts
+- Never call GitHub API directly — always use lib/github.ts

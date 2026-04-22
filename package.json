@@ -1,0 +1,43 @@
+{
+  "name": "ai-assistance-repo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/src/server.js",
+    "test": "vitest run src/",
+    "evals": "vitest run evals/",
+    "check-env": "tsx scripts/check-env.ts",
+    "review-pr": "tsx scripts/review-pr.ts",
+    "create-pr": "tsx scripts/create-pr.ts",
+    "check-pr-ready": "tsx scripts/check-pr-ready.ts",
+    "bug-fix": "tsx scripts/bug-fix.ts",
+    "write-tests": "tsx scripts/write-tests.ts",
+    "fix-tests": "tsx scripts/fix-tests.ts",
+    "write-docs": "tsx scripts/write-docs.ts",
+    "explain-code": "tsx scripts/explain-code.ts",
+    "suggest-refactor": "tsx scripts/suggest-refactor.ts",
+    "db-migrate": "tsx scripts/db-migrate.ts",
+    "generate-postman": "tsx scripts/generate-postman.ts",
+    "generate-swagger": "tsx scripts/generate-swagger.ts",
+    "mock-api": "tsx scripts/mock-api.ts",
+    "mcp": "tsx mcp/index.ts"
+  },
+  "dependencies": {
+    "@octokit/rest": "^21.0.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.19.0",
+    "pg": "^8.12.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@types/express": "^4.17.0",
+    "@types/node": "^20.19.39",
+    "@types/pg": "^8.11.0",
+    "tsx": "^4.11.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
